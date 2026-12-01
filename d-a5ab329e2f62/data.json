@@ -1,6 +1,125 @@
 {
- "updated": "01.12 08:48",
+ "updated": "01.12 08:50",
  "tasks": [
+  {
+   "id": "RlpzdS1HaTdDT1N6REZVSw",
+   "title": "Гайд и приветствие канала: «2 декабря» → 9 декабря",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "VVBZNm1UMVdYUHZ2VEhJNQ",
+   "title": "Время эфира 09.12: ответ Вовы → написать Эве",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "M0Q1RmFDSkpPSVlTXzJadA",
+   "title": "Бот-куратор Мастер-Профи: тест на текущей группе",
+   "list": "Илона",
+   "due": "2026-12-04",
+   "done": false
+  },
+  {
+   "id": "QTFlLWlsRFcxakd4QkV3LQ",
+   "title": "Смолянисты: приглашение на эфир 02.12 лично и в сообществе",
+   "list": "Илона",
+   "due": "2026-12-02",
+   "done": false
+  },
+  {
+   "id": "TktmMXRKcktIN2cxZVpXQg",
+   "title": "Подписка Claude для команды - подключить с Илоной",
+   "list": "Илона",
+   "due": "2026-11-30",
+   "done": false
+  },
+  {
+   "id": "a0NKNVlKQ3N1VEcxalA2ZA",
+   "title": "Переподключить Instagram в SaleBot",
+   "list": "Илона",
+   "due": "2026-11-27",
+   "done": false
+  },
+  {
+   "id": "MGl1ZFVlYjlSMHI5djZhRA",
+   "title": "Аккаунт школы: аватарка-логотип + хайлайты «Курс» и «Отзывы»",
+   "list": "Илона",
+   "due": "2026-11-30",
+   "done": false
+  },
+  {
+   "id": "c2xOYnpoQjFjQkUyckU3RA",
+   "title": "Сторис на пт 27.11: тема от Илоны, сценарий",
+   "list": "Илона",
+   "due": "2026-11-27",
+   "done": false
+  },
+  {
+   "id": "aGRVTjFKYnlNM05HWUk3VQ",
+   "title": "Назвать день перенесённой планёрки",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "Zm9sQW45eFI2VEdSaXlLQQ",
+   "title": "Прогрев: какие сторис и рилсы до 01.12 - мне одной строкой",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "WFN3Uml5SEszN1NZS2lpRw",
+   "title": "Видео в папку «Готовые рилсы» (Подносы или «Сколько денег на первый стол»)",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "azBUYmxKU24yNFI0RW10NQ",
+   "title": "Первичка заявок: вечером одно сообщение Илоне",
+   "list": "Илона",
+   "due": "2026-11-24",
+   "done": false
+  },
+  {
+   "id": "QzdudG1kOUZXRzFIZGRnSg",
+   "title": "Прогрев «Выход в онлайн»: видео для рилсов в папку",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "ZkV4cmRxRko2VldZRmRoOQ",
+   "title": "Сторис вторника на кодовое слово",
+   "list": "Илона",
+   "due": "2026-11-24",
+   "done": false
+  },
+  {
+   "id": "c0ZmeTdLUGhHd0p0RUlPVQ",
+   "title": "Видео «Подносы» в папку «Готовые рилсы»",
+   "list": "Илона",
+   "due": "2026-11-24",
+   "done": false
+  },
+  {
+   "id": "bXpTS25yWHY2WU9iRXA4RA",
+   "title": "Выгрузка тех, кто ставит «+» в канале «Илона хобби», в «Паук»",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "eG9ZMXk5X3AyYjdCc3Nwbw",
+   "title": "Контент-календарь на месяц (4 единицы: подкаст, эфир, видео 20 мин, гайд)",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
   {
    "id": "LXlPaVhPaW1NNVd0Qm1hXw",
    "title": "В ЦЗН уточнено про бесплатное обучение на права категории B (набор, автошколы, документы)",
