@@ -75,7 +75,7 @@ function toggle(t){const nd=!t.done;tasks[t.id]={...tasks[t.id],done:nd,doneAt:n
 (async()=>{
  render();
  try{const r=await fetch("data.json?"+Date.now());const d=await r.json();
-  tasks={};(d.tasks||[]).forEach(t=>{const m=marks[t.id];tasks[t.id]={...t,done:t.id in marks?!!m:!!t.done,doneAt:typeof m==="string"?m:null}});
+  tasks={};(d.tasks||[]).forEach(t=>{const m=marks[t.id];tasks[t.id]={...t,done:t.id in marks?!!m:!!t.done,doneAt:typeof m==="string"?m:(t.doneAt||null)}});
   events={};(d.events||[]).forEach((e,i)=>events["e"+i]=e);
   document.getElementById("upd").textContent=d.updated?"Обновлено "+d.updated:"";
  }catch(e){document.getElementById("sub").textContent="Не удалось загрузить данные"}
