@@ -1,5 +1,5 @@
 {
- "updated": "01.12 13:00",
+ "updated": "01.12 13:22",
  "tasks": [
   {
    "id": "LUJyeG51V3pQQXFGSEl0Mg",
@@ -145,6 +145,13 @@
    "id": "MGFEemU2RXNRaXp5em8tbQ",
    "title": "Мария: сервер для клиента куплен (Атлас, ИИ-помощник)",
    "list": "Клиенты",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "MVhVSkhmUDJHSGJVOXVTTA",
+   "title": "Не пропустить Тайного Санту",
+   "list": "Личное",
    "due": "2026-12-01",
    "done": false
   },
