@@ -39,7 +39,7 @@ h2.red{color:var(--red)}
 <script>
 const MON=["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"];
 const WD=["Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота"],WS=["Вс","Пн","Вт","Ср","Чт","Пт","Сб"];
-const ORDER=["Клиенты","Личное","Стратегия: развитие и бренд"];
+const ORDER=["Илона","Клиенты","Личное","Стратегия: развитие и бренд"];
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const today=iso(new Date());let sel=today,tasks={},events={},db=null,loaded=false;
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
