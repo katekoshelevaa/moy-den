@@ -1,0 +1,85 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><script src="https://telegram.org/js/telegram-web-app.js"></script>
+<title>Мой день</title>
+<meta name="robots" content="noindex">
+<style>html{color-scheme:light}
+:root{--bg:#fffdf6;--fg:#1a1a1a;--mut:#8a8578;--acc:#d9a400;--line:#ece6d3;--red:#c0392b;--card:#fff8e1;--sel:#d9a400;--selfg:#1a1a1a;--font:Inter,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1a16;--fg:#f2eee2;--mut:#9a9486;--acc:#f0b90b;--line:#34312a;--red:#ff7b6b;--card:#26241d;--sel:#f0b90b;--selfg:#1b1a16;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1a16;--fg:#f2eee2;--mut:#9a9486;--acc:#f0b90b;--line:#34312a;--red:#ff7b6b;--card:#26241d;--sel:#f0b90b;--selfg:#1b1a16;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;padding-block:20px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:560px;margin:0 auto}
+h1{font-size:28px;margin:0 0 4px;text-wrap:balance}
+.sub{color:var(--mut);font-size:14px;margin-bottom:16px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:22px}
+.day{border:0;background:none;color:var(--fg);font:inherit;padding:8px 0;border-radius:14px;text-align:center;cursor:pointer;min-width:0}
+.day small{display:block;color:var(--mut);font-size:12px}
+.day b{font-size:19px}
+.day.sel{background:var(--sel);color:var(--selfg)}.day.sel small{color:var(--selfg);opacity:.75}.day.sel i{background:var(--selfg)}
+.day i{display:block;width:6px;height:6px;border-radius:50%;background:var(--acc);margin:3px auto 0}
+.day:focus-visible,.row:focus-visible{outline:2px solid var(--acc)}
+h2{font-size:18px;margin:22px 0 6px;color:var(--acc)}
+h2.red{color:var(--red)}
+.row{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.ck{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--acc);margin-top:1px;display:grid;place-items:center;color:#fff;font-size:15px}
+.row.done .ck{background:var(--acc)}
+.row.done .t{color:var(--mut);text-decoration:line-through}
+.row.over .ck{border-color:var(--red)}
+.t{min-width:0;overflow-wrap:anywhere}
+.n{font-size:13px;color:var(--mut)}
+.ev{display:flex;gap:12px;padding:7px 0;color:var(--mut)}.ev b{color:var(--fg);min-width:56px;font-weight:600}
+.empty{color:var(--mut);padding:30px 0;text-align:center}
+.prog{height:6px;background:var(--line);border-radius:3px;margin-bottom:8px;overflow:hidden}.prog>div{height:100%;background:var(--acc)}
+</style>
+</head><body><main>
+<h1 id="ttl">Мой день</h1>
+<div class="sub" id="sub">Загружаю</div>
+<nav class="week" id="week" aria-label="Неделя"></nav>
+<div id="list"></div>
+<div class="sub" id="upd" style="margin-top:20px"></div>
+</main>
+<script>
+const MON=["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"];
+const WD=["Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота"],WS=["Вс","Пн","Вт","Ср","Чт","Пт","Сб"];
+const ORDER=["Клиенты","Личное","Стратегия: развитие и бренд"];
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=iso(new Date());let sel=today,tasks={},events={},db=null,loaded=false;
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function render(){
+ const d=new Date(sel+"T12:00:00");
+ document.getElementById("ttl").textContent=WD[d.getDay()]+", "+d.getDate()+" "+MON[d.getMonth()];
+ const all=Object.entries(tasks).map(([id,t])=>({id,...t}));
+ const day=all.filter(t=>t.due===sel);
+ const over=sel===today?all.filter(t=>t.due&&t.due<today&&!t.done):[];
+ const ev=Object.values(events).filter(e=>e.date===sel).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
+ const shown=day.concat(over);const dn=shown.filter(t=>t.done).length;
+ document.getElementById("sub").textContent=loaded?(shown.length?"Сделано "+dn+" из "+shown.length:"Задач на этот день нет"):"Загружаю";
+ const wk=document.getElementById("week");wk.replaceChildren();
+ const base=new Date(today+"T12:00:00");const dow=(base.getDay()+6)%7;base.setDate(base.getDate()-dow);
+ for(let i=0;i<7;i++){const x=new Date(base);x.setDate(base.getDate()+i);const k=iso(x);
+  const b=el("button","day"+(k===sel?" sel":""));b.type="button";b.append(el("small",null,WS[x.getDay()]),el("b",null,x.getDate()));
+  if(all.some(t=>t.due===k&&!t.done))b.append(el("i"));b.onclick=()=>{sel=k;render()};wk.append(b)}
+ const L=document.getElementById("list");L.replaceChildren();
+ if(shown.length){const p=el("div","prog");const f=el("div");f.style.width=(100*dn/shown.length)+"%";p.append(f);L.append(p)}
+ if(ev.length){L.append(el("h2",null,"Календарь"));ev.forEach(e=>{const r=el("div","ev");r.append(el("b",null,e.time||"весь день"),el("span",null,e.title));L.append(r)})}
+ const groups=ORDER.concat(day.map(t=>t.list).filter(l=>!ORDER.includes(l)));
+ [...new Set(groups)].forEach(g=>{const ts=day.filter(t=>t.list===g);if(!ts.length)return;L.append(el("h2",null,g));ts.forEach(t=>L.append(row(t,false)))});
+ if(over.length){L.append(el("h2","red","Перенесено с прошлых дней"));over.sort((a,b)=>a.due.localeCompare(b.due)).forEach(t=>L.append(row(t,true)))}
+ if(!shown.length&&!ev.length&&loaded)L.append(el("div","empty","Свободный день 💛"))
+}
+function row(t,over){
+ const b=el("button","row"+(t.done?" done":"")+(over?" over":""));b.type="button";
+ const c=el("span","ck",t.done?"✓":"");const w=el("span","t");w.append(el("div",null,t.title));
+ const note=[over?"со "+t.due.slice(8)+"."+t.due.slice(5,7):"",t.note||""].filter(Boolean).join(" · ");if(note)w.append(el("div","n",note));
+ b.append(c,w);b.onclick=()=>toggle(t);return b}
+let marks={};try{marks=JSON.parse(localStorage.getItem("marks")||"{}")}catch(e){}
+function toggle(t){const nd=!t.done;tasks[t.id]={...tasks[t.id],done:nd};marks[t.id]=nd;try{localStorage.setItem("marks",JSON.stringify(marks))}catch(e){}render()}
+(async()=>{
+ render();
+ try{const r=await fetch("data.json?"+Date.now());const d=await r.json();
+  tasks={};(d.tasks||[]).forEach(t=>{tasks[t.id]={...t,done:t.id in marks?marks[t.id]:!!t.done}});
+  events={};(d.events||[]).forEach((e,i)=>events["e"+i]=e);
+  document.getElementById("upd").textContent=d.updated?"Обновлено "+d.updated:"";
+ }catch(e){document.getElementById("sub").textContent="Не удалось загрузить данные"}
+ loaded=true;render();
+})();
+</script>
+</body></html>
