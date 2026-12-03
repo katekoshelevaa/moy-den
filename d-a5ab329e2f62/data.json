@@ -1,5 +1,5 @@
 {
- "updated": "03.12 05:00",
+ "updated": "03.12 06:00",
  "tasks": [
   {
    "id": "aWNNbExndmNtR1pIOWZ0dA",
@@ -160,6 +160,27 @@
    "title": "Мария: сервер для клиента куплен (Атлас, ИИ-помощник)",
    "list": "Клиенты",
    "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "ZzVta19USWdBVzJCekJnQw",
+   "title": "Фото Миры распечатаны (если успеешь)",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "dkNKdE9BS1Qwc1ZGVjFIVg",
+   "title": "Шары для дня рождения заказаны",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "eTcwOVE4RHlWLUV6WVNSTg",
+   "title": "Салфетки куплены (Коломарт)",
+   "list": "Личное",
+   "due": "2026-12-03",
    "done": false
   },
   {
