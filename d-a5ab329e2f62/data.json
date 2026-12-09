@@ -1,17 +1,337 @@
 {
- "updated": "08.12 18:00",
- "tasks": [],
+ "updated": "09.12 04:00",
+ "tasks": [
+  {
+   "id": "aWNNbExndmNtR1pIOWZ0dA",
+   "title": "Рилсы загружены на Google Диск",
+   "list": "Илона",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "T2Zia2lJNlU3VE1ZZlc4RQ",
+   "title": "Перенести старые рилсы в папку «Готовые рилсы» на Диске",
+   "list": "Илона",
+   "due": "2026-12-09",
+   "done": false
+  },
+  {
+   "id": "LUJyeG51V3pQQXFGSEl0Mg",
+   "title": "Два рилса Илоны выложены",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "dG0tRHhRZVlmLUpuY1FZTQ",
+   "title": "Продающий бот для Илоны доделан",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "QXNadWJ5aVNYUnJNR1RrZw",
+   "title": "Сервер для Илоны куплен",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "RlpzdS1HaTdDT1N6REZVSw",
+   "title": "Гайд и приветствие канала: «2 декабря» → 9 декабря",
+   "list": "Илона",
+   "due": "2026-12-09",
+   "done": false
+  },
+  {
+   "id": "VVBZNm1UMVdYUHZ2VEhJNQ",
+   "title": "Время эфира 09.12: ответ Вовы → написать Эве",
+   "list": "Илона",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "M0Q1RmFDSkpPSVlTXzJadA",
+   "title": "Бот-куратор Мастер-Профи: тест на текущей группе",
+   "list": "Илона",
+   "due": "2026-12-04",
+   "done": false
+  },
+  {
+   "id": "QTFlLWlsRFcxakd4QkV3LQ",
+   "title": "Смолянисты: приглашение на эфир 02.12 лично и в сообществе",
+   "list": "Илона",
+   "due": "2026-12-02",
+   "done": false
+  },
+  {
+   "id": "TktmMXRKcktIN2cxZVpXQg",
+   "title": "Подписка Claude для команды - подключить с Илоной",
+   "list": "Илона",
+   "due": "2026-11-30",
+   "done": false
+  },
+  {
+   "id": "a0NKNVlKQ3N1VEcxalA2ZA",
+   "title": "Переподключить Instagram в SaleBot",
+   "list": "Илона",
+   "due": "2026-11-27",
+   "done": false
+  },
+  {
+   "id": "MGl1ZFVlYjlSMHI5djZhRA",
+   "title": "Аккаунт школы: аватарка-логотип + хайлайты «Курс» и «Отзывы»",
+   "list": "Илона",
+   "due": "2026-11-30",
+   "done": false
+  },
+  {
+   "id": "c2xOYnpoQjFjQkUyckU3RA",
+   "title": "Сторис на пт 27.11: тема от Илоны, сценарий",
+   "list": "Илона",
+   "due": "2026-11-27",
+   "done": false
+  },
+  {
+   "id": "aGRVTjFKYnlNM05HWUk3VQ",
+   "title": "Назвать день перенесённой планёрки",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "Zm9sQW45eFI2VEdSaXlLQQ",
+   "title": "Прогрев: какие сторис и рилсы до 01.12 - мне одной строкой",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "WFN3Uml5SEszN1NZS2lpRw",
+   "title": "Видео в папку «Готовые рилсы» (Подносы или «Сколько денег на первый стол»)",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "azBUYmxKU24yNFI0RW10NQ",
+   "title": "Первичка заявок: вечером одно сообщение Илоне",
+   "list": "Илона",
+   "due": "2026-11-24",
+   "done": false
+  },
+  {
+   "id": "QzdudG1kOUZXRzFIZGRnSg",
+   "title": "Прогрев «Выход в онлайн»: видео для рилсов в папку",
+   "list": "Илона",
+   "due": "2026-11-25",
+   "done": false
+  },
+  {
+   "id": "ZkV4cmRxRko2VldZRmRoOQ",
+   "title": "Сторис вторника на кодовое слово",
+   "list": "Илона",
+   "due": "2026-11-24",
+   "done": false
+  },
+  {
+   "id": "c0ZmeTdLUGhHd0p0RUlPVQ",
+   "title": "Видео «Подносы» в папку «Готовые рилсы»",
+   "list": "Илона",
+   "due": "2026-11-24",
+   "done": false
+  },
+  {
+   "id": "bXpTS25yWHY2WU9iRXA4RA",
+   "title": "Выгрузка тех, кто ставит «+» в канале «Илона хобби», в «Паук»",
+   "list": "Илона",
+   "due": "2026-12-09",
+   "done": false
+  },
+  {
+   "id": "eG9ZMXk5X3AyYjdCc3Nwbw",
+   "title": "Контент-календарь на месяц (4 единицы: подкаст, эфир, видео 20 мин, гайд)",
+   "list": "Илона",
+   "due": "2026-12-09",
+   "done": false
+  },
+  {
+   "id": "MGFEemU2RXNRaXp5em8tbQ",
+   "title": "Мария: сервер для клиента куплен (Атлас, ИИ-помощник)",
+   "list": "Клиенты",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "OGpHcld6ZEtQWjBTaXA3bw",
+   "title": "Клод: агент перенесён",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "ZzVta19USWdBVzJCekJnQw",
+   "title": "Фото Миры распечатаны (если успеешь)",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "dkNKdE9BS1Qwc1ZGVjFIVg",
+   "title": "Шары для дня рождения заказаны",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "eTcwOVE4RHlWLUV6WVNSTg",
+   "title": "Салфетки куплены (Коломарт)",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "bTN6NFV3aXlpTVFUcWh6QQ",
+   "title": "Выплата в Продамусе: дата узнана",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "czNlWlFySTNyQThfa3NJTw",
+   "title": "Стирка запущена",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "QjdISlpfWTF0cGZITm1uNQ",
+   "title": "Дом убран к празднику",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "dXlZYzFoZnJ3dkxYLUY2ag",
+   "title": "Праздничная еда приготовлена",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "TVBQNkR0b0tTdGN6dVRXMg",
+   "title": "Продукты для праздника куплены или заказаны",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "OTd3dmhuTUJBSkthOG5FOQ",
+   "title": "Праздничный стол к дню рождения дочки составлен (меню)",
+   "list": "Личное",
+   "due": "2026-12-03",
+   "done": false
+  },
+  {
+   "id": "MVhVSkhmUDJHSGJVOXVTTA",
+   "title": "Не пропустить Тайного Санту",
+   "list": "Личное",
+   "due": "2026-12-09",
+   "done": false
+  },
+  {
+   "id": "LXlPaVhPaW1NNVd0Qm1hXw",
+   "title": "В ЦЗН уточнено про бесплатное обучение на права категории B (набор, автошколы, документы)",
+   "list": "Личное",
+   "due": "2026-11-09",
+   "done": false
+  },
+  {
+   "id": "SURrYnRJNWJXY0F2S09ZYQ",
+   "title": "Вопрос с оплатой ChatGPT решён вместе с Аней",
+   "list": "Личное",
+   "due": "2026-11-17",
+   "done": false
+  },
+  {
+   "id": "bEpOazJDME1oR2VkUFE1cw",
+   "title": "Календарь Святославу подключён",
+   "list": "Личное",
+   "due": "2026-11-28",
+   "done": false
+  },
+  {
+   "id": "el9SeU5xdmtteVN2QktmQQ",
+   "title": "Выбрана и начата первая книга из подборки (Браун «Дары несовершенства»)",
+   "list": "Личное",
+   "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "TnV3UTdLVVlPb0xhMHRLMg",
+   "title": "Репетитор ребёнку найден на Профи.ру (анкеты отобраны)",
+   "list": "Личное",
+   "due": "2026-11-30",
+   "done": false
+  },
+  {
+   "id": "SUdVRzQyeVo3dWwxVG9YeA",
+   "title": "Подготовка к группе по агентам сделана",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-12-02",
+   "done": false
+  },
+  {
+   "id": "Z0tJRlItYXVRYnZZQlU3ZQ",
+   "title": "Instagram подключён к Лие (повторная попытка)",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-11-16",
+   "done": false
+  },
+  {
+   "id": "dV9tM0JITDNNdEp6aDMzYw",
+   "title": "Бот для вакансий запущен",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-11-16",
+   "done": false
+  },
+  {
+   "id": "ZEY2d1VEcHJPajRfUFRpSw",
+   "title": "Урок ЛАБС посмотрен",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-11-21",
+   "done": false
+  },
+  {
+   "id": "bXdXSDZTbk1QVnBUNUJHQg",
+   "title": "Тексты для курса ассистентов доделаны",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-11-21",
+   "done": false
+  },
+  {
+   "id": "NnhpRHZyTW9mZ0phcjJVWQ",
+   "title": "Оффер для учениц мини-запуска готов",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-11-21",
+   "done": false
+  },
+  {
+   "id": "Sk4yclptUVo0b29xam04Tg",
+   "title": "Понято, как собирать заявки для бота «Ловец вакансий»",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-11-23",
+   "done": false
+  },
+  {
+   "id": "NXJXeXVsZ2JTazZnaGRLSw",
+   "title": "Telegram App подключён (api_id и api_hash для бота)",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-11-21",
+   "done": false
+  }
+ ],
  "events": [
-  {
-   "date": "2026-12-08",
-   "time": "11:20",
-   "title": "Стоматолог Мира 218 каб заполнить анкету заранее"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:00",
-   "title": "Илона созвон"
-  },
   {
    "date": "2026-12-09",
    "time": "19:00",
@@ -71,6 +391,11 @@
    "date": "2026-12-21",
    "time": "15:00",
    "title": "Созвон с Илоной и планёрка"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:00",
+   "title": "Праздничная домашка"
   }
  ]
 }
