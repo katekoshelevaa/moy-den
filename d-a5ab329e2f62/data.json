@@ -1,5 +1,5 @@
 {
- "updated": "14.12 11:00",
+ "updated": "14.12 12:00",
  "tasks": [
   {
    "id": "MkVNcDl6NVdQSTB4b05ZdA",
@@ -44,6 +44,13 @@
    "done": false
   },
   {
+   "id": "X2ladDEtVWJSblhkSGR5VA",
+   "title": "Илона: закреп в Telegram сделан",
+   "list": "Клиенты",
+   "due": "2026-12-14",
+   "done": false
+  },
+  {
    "id": "WGdTQWFkelptTjJoOHFiQg",
    "title": "Еда приготовлена",
    "list": "Личное",
@@ -83,6 +90,20 @@
    "title": "Выбрана и начата первая книга из подборки (Браун «Дары несовершенства»)",
    "list": "Личное",
    "due": "2026-12-01",
+   "done": false
+  },
+  {
+   "id": "anhoandoNUZ1bmdOUUU1aQ",
+   "title": "Другие соцсети подключены",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-12-14",
+   "done": false
+  },
+  {
+   "id": "N0RuNmF5QzdDY0tKRS15Yw",
+   "title": "Два рилса выложены",
+   "list": "Стратегия: развитие и бренд",
+   "due": "2026-12-14",
    "done": false
   },
   {
