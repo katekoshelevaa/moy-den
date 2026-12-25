@@ -1,5 +1,5 @@
 {
- "updated": "25.12 17:00",
+ "updated": "25.12 18:00",
  "tasks": [
   {
    "id": "MkVNcDl6NVdQSTB4b05ZdA",
@@ -48,6 +48,13 @@
    "title": "Илона: закреп в Telegram сделан",
    "list": "Клиенты",
    "due": "2026-12-14",
+   "done": false
+  },
+  {
+   "id": "RENwWDlnUEwxbHhWbEtpTw",
+   "title": "Размеры крепления пуфа измерены, замена куплена",
+   "list": "Личное",
+   "due": "2026-12-28",
    "done": false
   },
   {
