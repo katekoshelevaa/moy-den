@@ -1,5 +1,5 @@
 {
- "updated": "28.12 18:00",
+ "updated": "28.12 21:25",
  "tasks": [
   {
    "id": "MkVNcDl6NVdQSTB4b05ZdA",
@@ -48,6 +48,34 @@
    "title": "Илона: закреп в Telegram сделан",
    "list": "Клиенты",
    "due": "2026-12-14",
+   "done": false
+  },
+  {
+   "id": "UDhac3RXSTlMMEZwT1RfdA",
+   "title": "Еда на Новый год выбрана, выгодные предложения найдены",
+   "list": "Личное",
+   "due": "2026-12-29",
+   "done": false
+  },
+  {
+   "id": "b3Q1ZzdMeWpsNUdyelJCVQ",
+   "title": "Суп приготовлен",
+   "list": "Личное",
+   "due": "2026-12-29",
+   "done": false
+  },
+  {
+   "id": "YjRmdkdFdFdGZy1vUGd2UA",
+   "title": "Маше сделано мини-приложение",
+   "list": "Личное",
+   "due": "2026-12-29",
+   "done": false
+  },
+  {
+   "id": "MGJVWHdGVjJ1cVZEVDVCdA",
+   "title": "Ане подшиты штаны",
+   "list": "Личное",
+   "due": "2026-12-29",
    "done": false
   },
   {
@@ -199,11 +227,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-28",
-   "time": "15:00",
-   "title": "Созвон с Илоной и планёрка"
-  },
   {
    "date": "2026-12-29",
    "time": "15:00",
