@@ -44,6 +44,20 @@
    "done": false
   },
   {
+   "id": "RzVCSnRYWDYyWnRmRjZTbw",
+   "title": "Маша: вопросы по окончанию сотрудничества решены",
+   "list": "Клиенты",
+   "due": "2026-12-29",
+   "done": false
+  },
+  {
+   "id": "Y00wal9UeWNVRVRGa1VrUA",
+   "title": "Маша: мини-приложение сделано",
+   "list": "Клиенты",
+   "due": "2026-12-29",
+   "done": false
+  },
+  {
    "id": "X2ladDEtVWJSblhkSGR5VA",
    "title": "Илона: закреп в Telegram сделан",
    "list": "Клиенты",
@@ -60,13 +74,6 @@
   {
    "id": "b3Q1ZzdMeWpsNUdyelJCVQ",
    "title": "Суп приготовлен",
-   "list": "Личное",
-   "due": "2026-12-29",
-   "done": false
-  },
-  {
-   "id": "YjRmdkdFdFdGZy1vUGd2UA",
-   "title": "Маше сделано мини-приложение",
    "list": "Личное",
    "due": "2026-12-29",
    "done": false
@@ -224,6 +231,14 @@
    "list": "Стратегия: развитие и бренд",
    "due": "2026-11-21",
    "done": false
+  },
+  {
+   "id": "YjRmdkdFdFdGZy1vUGd2UA",
+   "title": "Маше сделано мини-приложение",
+   "list": "Личное",
+   "due": "2026-12-29",
+   "done": true,
+   "doneAt": "2026-12-28"
   }
  ],
  "events": [
